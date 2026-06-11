@@ -1,0 +1,9 @@
+{
+    "name": "FarmerOwl",
+    "version_number": "1.0.1",
+    "website_url": "https://github.com/Kinkoux/FarmerOwl",
+    "description": "A Farmer Owl that runs your whole garden: plows, plants seeds, waters, fertilizes and harvests garden beds automatically.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100"
+    ]
+}

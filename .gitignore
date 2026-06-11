@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+
+# Packaged build artifacts (DLL is compiled; zips are release bundles)
+*.zip
+package/*.dll
+
+# IDE / user files
+*.user
+.vs/
